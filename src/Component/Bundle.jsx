@@ -239,7 +239,7 @@ const scrollToSection = (section,path) => {
     <section className="flex flex-col gap-1">
       <header
         className="w-full p-[6px_20px] flex justify-between items-center shadow-md fixed top-0 z-50"
-       { backgroundColor: isDarkMode ? "#111" : "#fff" ,color:!isDarkMode ? "#111" : "#fff" }
+       { backgroundColor: isDarkMode ? "#000" : "#fff" ,color:!isDarkMode ? "#fff" : "#000" }
       >
         <div className="flex items-center justify-between w-full">
           <div className="w-[50px] h-[50px] rounded-full bg-white">
