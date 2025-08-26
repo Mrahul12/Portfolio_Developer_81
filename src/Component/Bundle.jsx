@@ -83,7 +83,7 @@ const scrollToSection = (section,path) => {
     "Experience",
     "Projects",
     "ContactUs",
-    "More",
+    
   ];
 
   const handleLangChange = () => {
