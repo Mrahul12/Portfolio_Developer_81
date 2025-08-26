@@ -239,7 +239,7 @@ const scrollToSection = (section,path) => {
     <section className="flex flex-col gap-1">
       <header
         className="w-full p-[6px_20px] flex justify-between items-center shadow-md fixed top-0 z-50"
-        style={{ backgroundColor: isDarkMode ? "#F547A8" : "#f5f5f5" }}
+       { backgroundColor: isDarkMode ? "#111" : "#fff" ,color:!isDarkMode ? "#111" : "#fff" }
       >
         <div className="flex items-center justify-between w-full">
           <div className="w-[50px] h-[50px] rounded-full bg-white">
@@ -296,7 +296,7 @@ const scrollToSection = (section,path) => {
         className={`md:hidden fixed top-[64px] right-0 h-[100vh] w-2/3 transition-transform duration-300 z-[999] ${
           menuOpen ? "translate-x-0" : "translate-x-full"
         }`}
-        style={{ backgroundColor: isDarkMode ? "#111" : "#f5f5f5" }}
+        style={{ backgroundColor: isDarkMode ? "#111" : "#fff" ,color:!isDarkMode ? "#111" : "#fff" }}
       >
         <ul className="flex flex-col gap-4 p-5">
           <li className="flex gap-2 items-center cursor-pointer ">
